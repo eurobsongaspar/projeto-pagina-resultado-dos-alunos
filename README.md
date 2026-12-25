@@ -8,7 +8,7 @@ Tecnologias | Projeto | Layout | Aprendizados
 
 ![Capa do projeto Resultados dos alunos](capa.png)
 
-🔗 **Página no ar:** [URL do GitHub Pages — preencher quando publicar]
+🔗 **Página no ar:** [URL do GitHub Pages](https://eurobsongaspar.github.io/projeto-pagina-resultado-dos-alunos/)
 
 ## 🚀 Tecnologias
 
