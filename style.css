@@ -1,0 +1,139 @@
+/* Remove estilos padrão e define o cálculo correto das medidas. */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Define a base de tamanho, texto e fundo da página. */
+html {
+  font-size: 62.5%;
+  color: #121212;
+  background-color: #e9efef;
+}
+
+/* Organiza o corpo da página em coluna e ocupa a altura da tela. */
+body {
+  /* dvh = altura real da tela do celular, contando a barra do navegador.
+   Com vh a página ficava maior que a tela e uma barrinha de rolagem aparecia. Troquei por 100dvh e tudo se ajustou.*/
+
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Inter", sans-serif;
+}
+
+/* Estiliza a área do título. */
+header {
+  background-color: #0f2a2a;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Cor verde usada em alunos aprovados e seus ícones. */
+.icone-aprovado,
+.aprovado {
+  color: #00bfa6;
+}
+
+/* Cor vermelha usada em alunos reprovados e seus ícones. */
+.icone-reprovado,
+.reprovado {
+  color: #c93a2a;
+}
+
+/* Usa a fonte Sora nos títulos. */
+h1,
+#info-aluno h2 {
+  font-family: "Sora", sans-serif;
+}
+
+/* Estiliza o título principal. */
+h1 {
+  font-size: 2rem;
+  color: #00bfa6;
+}
+
+/* Espaço principal que contém todos os cartões. */
+.container {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+/* Estiliza cada cartão de aluno. */
+.card {
+  width: 100%;
+  max-width: 600px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 10px solid #00bfa6;
+  display: flex;
+  flex-direction: row;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+/* Agrupa nome e situação do aluno dentro do cartão. */
+.info-aluno {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estiliza o nome do aluno. */
+.info-aluno h2 {
+  font-size: 1.8rem;
+  display: flex;
+  flex-direction: row;
+  color: #0f2a2a;
+}
+
+/* Estiliza a situação: aprovado ou reprovado. */
+.info-aluno p {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  font-size: 1.2rem;
+  text-transform: uppercase; /*Deixa as letras Maiúsculas*/
+  letter-spacing: 0.12em; /*Cria espaço entre as letras*/
+  font-weight: 600;
+}
+
+/* Posiciona o ícone à direita do cartão. */
+.icone {
+  display: flex;
+  flex-direction: row;
+  margin-left: auto;
+}
+
+/* Define o tamanho do ícone de aprovação ou reprovação. */
+.icone i {
+  font-size: 1.8rem;
+}
+
+/* Estiliza a área do rodapé. */
+footer {
+  padding: 15px;
+  background-color: #00bfa6;
+}
+
+/* Estiliza o texto dentro do rodapé. */
+footer p {
+  color: #e9efef;
+  font-size: 1.2rem;
+  text-align: center;
+}
+footer a {
+  color: #e9efef;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #e9efef;
+  text-decoration: underline;
+}
